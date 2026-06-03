@@ -1,0 +1,6 @@
+{
+  "name": "feedback",
+  "version": "1.0.0",
+  "description": "接收客户反馈并通过飞书机器人推送",
+  "main": "index.js"
+}

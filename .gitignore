@@ -1,0 +1,58 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Logs & Temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Node (cloudfunctions etc.)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Build / Dist
+dist/
+build/
+*.vsix
+
+# Package lock (use exact versions)
+# package-lock.json
+# yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Archives (uncomment if needed)
+# *.zip
+# *.tar.gz
+# *.rar
